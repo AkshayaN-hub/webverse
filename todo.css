@@ -1,0 +1,113 @@
+/* ==========================
+TODO APP
+========================== */
+
+.todo-section{
+
+padding-top:130px;
+
+width:90%;
+
+margin:auto;
+
+}
+
+.todo-container{
+
+max-width:700px;
+
+margin:auto;
+
+background:#1e293b;
+
+padding:30px;
+
+border-radius:15px;
+
+}
+
+.todo-container input{
+
+width:100%;
+
+padding:15px;
+
+margin-bottom:20px;
+
+border:none;
+
+border-radius:8px;
+
+font-size:16px;
+
+}
+
+.todo-container button{
+
+padding:12px 25px;
+
+background:#38bdf8;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+margin-bottom:20px;
+
+}
+
+.todo-container ul{
+
+list-style:none;
+
+}
+
+.todo-container li{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px;
+
+background:#334155;
+
+margin-bottom:15px;
+
+border-radius:10px;
+
+}
+
+.todo-container li span{
+
+font-size:17px;
+
+}
+
+.completed span{
+
+text-decoration:line-through;
+
+opacity:.6;
+
+}
+
+.complete{
+
+background:#16a34a !important;
+
+margin-right:10px;
+
+}
+
+.delete{
+
+background:#ef4444 !important;
+
+}
